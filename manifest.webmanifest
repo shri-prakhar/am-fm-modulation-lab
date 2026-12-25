@@ -1,0 +1,16 @@
+{
+  "name": "AM / FM Modulation Lab (SP22)",
+  "short_name": "AM FM Lab",
+  "description": "Simulate AM, DSB-SC, SSB, VSB and FM: waveforms, spectrum, AWGN and output SNR.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#12201d",
+  "theme_color": "#12201d",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
